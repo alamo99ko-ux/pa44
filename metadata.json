@@ -1,0 +1,6 @@
+{
+  "name": "Piper PA-44 Seminole 브리핑 아카이브",
+  "description": "Piper PA-44 Seminole 다발 훈련기 공식 브로셔 기반 상세 제원, Garmin G1000 NXi 계기판 분석, 탑재량 계산기 및 운항 참고 자료 웹 게시물",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
